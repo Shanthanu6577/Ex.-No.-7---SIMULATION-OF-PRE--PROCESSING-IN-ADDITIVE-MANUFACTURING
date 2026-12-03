@@ -39,9 +39,8 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-<img width="1920" height="1200" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/3f6de713-34a3-4572-8472-bdf026fccf4f" />
-<img width="1920" height="1200" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/3c57d9dd-26fa-4564-97f2-cb660428335c" />
-<img width="1920" height="1200" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/676ca1fd-f9a3-41d0-ab6b-b8581b089f6d" />
+<img width="1920" height="1200" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/ad9be6f5-d9ff-4978-80db-e68e81fbf2a5" />
+
 
 ### Name: Hemaragini.K
 ### Register Number: 26014761
