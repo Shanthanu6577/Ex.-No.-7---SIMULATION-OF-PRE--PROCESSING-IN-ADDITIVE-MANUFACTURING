@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 03-12-2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -39,14 +39,12 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
+<img width="1920" height="1200" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/3f6de713-34a3-4572-8472-bdf026fccf4f" />
+<img width="1920" height="1200" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/3c57d9dd-26fa-4564-97f2-cb660428335c" />
+<img width="1920" height="1200" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/676ca1fd-f9a3-41d0-ab6b-b8581b089f6d" />
 
-## Output:
-
-### Name:
-### Register Number:
+### Name: Hemaragini.K
+### Register Number: 26014761
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
